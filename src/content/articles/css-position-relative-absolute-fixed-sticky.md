@@ -1,8 +1,10 @@
 ---
 title: "CSS Position: relative, absolute, fixed and sticky"
 slug: css-position-relative-absolute-fixed-sticky
-metaDescription: Learn the CSS position property with simple examples. Understand static, relative, absolute, fixed and sticky, offsets, and containing blocks.
-image: https://placehold.co/1200x630/02162b/72eb6c/png?text=CSS+Position
+metaDescription: Learn the CSS position property with simple examples.
+  Understand static, relative, absolute, fixed and sticky, offsets, and
+  containing blocks.
+image: css-position-relative-absolute-fixed-sticky-bishal-biswas.webp
 author: Bishal Biswas
 publishDate: 2026-12-01
 isDraft: false
