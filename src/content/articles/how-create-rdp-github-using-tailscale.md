@@ -226,7 +226,10 @@ Follow these steps:
 
 If everything is configured correctly, we should be able to access the temporary Windows desktop.
 
-![Windows PC connecting to a temporary GitHub Actions Windows runner through Tailscale](windows-rdp-connection.png "Windows PC connecting to a temporary GitHub Actions Windows runner through Tailscale")
+<figure>
+  <img src="/uploads/articles/windows-rdp-connection.png‎" alt="Windows PC connecting to a temporary GitHub Actions Windows runner through Tailscale" />
+  <figcaption>Windows PC connecting to a temporary GitHub Actions Windows runner through Tailscale</figcaption>
+</figure>
 
 ## Step 6: Connect from an Android phone
 
@@ -265,11 +268,6 @@ Enter the following details:
 | Password | Your `RDP_PASSWORD` secret         |
 
 Save the connection and tap it to connect.
-
-<figure>
-  <img src="images/android-rdp-connection.svg" alt="Android phone connecting to a Windows remote desktop using Tailscale and an RDP client" />
-  <figcaption>Android needs Tailscale for networking and an RDP client for remote desktop access.</figcaption>
-</figure>
 
 That's it! We can now access the temporary Windows desktop from Android.
 
