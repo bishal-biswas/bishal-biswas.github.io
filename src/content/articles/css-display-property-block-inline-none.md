@@ -1,8 +1,10 @@
 ---
-title: "The CSS display Property Explained"
+title: The CSS display Property Explained
 slug: css-display-property-block-inline-none
-metaDescription: Learn the CSS display property with examples, including block, inline, inline-block, none, flex, grid and contents, and how display none differs from hidden.
-image: https://placehold.co/1200x630/02162b/72eb6c/png?text=CSS+display
+metaDescription: Learn the CSS display property with examples, including block,
+  inline, inline-block, none, flex, grid and contents, and how display none
+  differs from hidden.
+image: css-display-property-block-inline-none.webp
 author: Bishal Biswas
 publishDate: 2026-12-03
 isDraft: false
