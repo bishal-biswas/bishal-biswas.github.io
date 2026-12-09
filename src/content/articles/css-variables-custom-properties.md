@@ -1,8 +1,10 @@
 ---
-title: "CSS Variables (Custom Properties) Explained"
+title: CSS Variables (Custom Properties) Explained
 slug: css-variables-custom-properties
-metaDescription: Learn how CSS variables (custom properties) work, how to declare and use them with var(), fallbacks, scope, theming and changing them with JavaScript.
-image: https://placehold.co/1200x630/02162b/72eb6c/png?text=CSS+Variables
+metaDescription: Learn how CSS variables (custom properties) work, how to
+  declare and use them with var(), fallbacks, scope, theming and changing them
+  with JavaScript.
+image: css-variables-custom-properties.webp
 author: Bishal Biswas
 publishDate: 2026-12-07
 isDraft: false
