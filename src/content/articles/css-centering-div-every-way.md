@@ -1,8 +1,10 @@
 ---
-title: "How I Center a div in CSS (Every Way That Works)"
+title: How I Center a div in CSS (Every Way That Works)
 slug: css-centering-div-every-way
-metaDescription: Learn every practical way to center a div in CSS, including margin auto, text-align, flexbox, grid, absolute positioning and align-content, with clear examples.
-image: https://placehold.co/1200x630/02162b/72eb6c/png?text=Center+a+div
+metaDescription: Learn every practical way to center a div in CSS, including
+  margin auto, text-align, flexbox, grid, absolute positioning and
+  align-content, with clear examples.
+image: css-centering-div-every-way.webp
 author: Bishal Biswas
 publishDate: 2026-12-13
 isDraft: false
