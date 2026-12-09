@@ -1,8 +1,10 @@
 ---
-title: "CSS Media Queries and Responsive Design for Beginners"
+title: CSS Media Queries and Responsive Design for Beginners
 slug: css-media-queries-responsive-design
-metaDescription: Learn CSS media queries and responsive design with simple examples, including the viewport meta tag, mobile-first breakpoints, range syntax and dark mode.
-image: https://placehold.co/1200x630/02162b/72eb6c/png?text=Media+Queries
+metaDescription: Learn CSS media queries and responsive design with simple
+  examples, including the viewport meta tag, mobile-first breakpoints, range
+  syntax and dark mode.
+image: css-media-queries-responsive-design.webp
 author: Bishal Biswas
 publishDate: 2026-12-05
 isDraft: false
