@@ -1,8 +1,10 @@
 ---
-title: "CSS Transitions and Animations for Beginners"
+title: CSS Transitions and Animations for Beginners
 slug: css-transitions-animations-beginners
-metaDescription: Learn CSS transitions and keyframe animations from scratch, with simple examples, timing functions, performance tips and reduced motion support.
-image: https://placehold.co/1200x630/02162b/72eb6c/png?text=CSS+Animations
+metaDescription: Learn CSS transitions and keyframe animations from scratch,
+  with simple examples, timing functions, performance tips and reduced motion
+  support.
+image: css-transitions-animations-beginners.webp
 author: Bishal Biswas
 publishDate: 2026-12-11
 isDraft: false
