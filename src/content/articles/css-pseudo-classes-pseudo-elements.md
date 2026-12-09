@@ -1,8 +1,10 @@
 ---
-title: "CSS Pseudo-Classes and Pseudo-Elements Explained"
+title: CSS Pseudo-Classes and Pseudo-Elements Explained
 slug: css-pseudo-classes-pseudo-elements
-metaDescription: Learn the difference between CSS pseudo-classes and pseudo-elements, with examples of :hover, :focus-visible, :nth-child, :has(), ::before and ::after.
-image: https://placehold.co/1200x630/02162b/72eb6c/png?text=Pseudo+Classes
+metaDescription: Learn the difference between CSS pseudo-classes and
+  pseudo-elements, with examples of :hover, :focus-visible, :nth-child, :has(),
+  ::before and ::after.
+image: css-pseudo-classes-pseudo-elements.webp
 author: Bishal Biswas
 publishDate: 2026-12-09
 isDraft: false
