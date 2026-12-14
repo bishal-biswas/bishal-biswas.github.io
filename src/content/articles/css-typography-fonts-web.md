@@ -1,8 +1,10 @@
 ---
 title: "CSS Typography: Fonts, Sizes and Line Height"
 slug: css-typography-fonts-web
-metaDescription: Learn CSS typography basics, including font-family stacks, web fonts, font-size with rem and clamp(), font-weight, line-height and readable line length.
-image: https://placehold.co/1200x630/02162b/72eb6c/png?text=CSS+Typography
+metaDescription: Learn CSS typography basics, including font-family stacks, web
+  fonts, font-size with rem and clamp(), font-weight, line-height and readable
+  line length.
+image: css-typography-fonts-web.webp
 author: Bishal Biswas
 publishDate: 2026-12-15
 isDraft: false
