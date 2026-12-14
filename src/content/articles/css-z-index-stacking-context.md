@@ -1,8 +1,10 @@
 ---
-title: "CSS z-index and Stacking Context Explained"
+title: CSS z-index and Stacking Context Explained
 slug: css-z-index-stacking-context
-metaDescription: Learn how CSS z-index really works, why z-index 9999 sometimes does nothing, what creates a stacking context, and how to fix common layering bugs.
-image: https://placehold.co/1200x630/02162b/72eb6c/png?text=CSS+z-index
+metaDescription: Learn how CSS z-index really works, why z-index 9999 sometimes
+  does nothing, what creates a stacking context, and how to fix common layering
+  bugs.
+image: css-z-index-stacking-context.webp
 author: Bishal Biswas
 publishDate: 2026-12-17
 isDraft: false
