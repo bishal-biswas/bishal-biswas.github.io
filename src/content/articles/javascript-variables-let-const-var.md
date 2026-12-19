@@ -1,8 +1,10 @@
 ---
 title: "JavaScript Variables: let, const and var Explained"
 slug: javascript-variables-let-const-var
-metaDescription: Learn the difference between let, const and var in JavaScript, including scope, hoisting, reassignment and which keyword to use in modern code.
-image: https://placehold.co/1200x630/00151f/f7df1e/png?text=JS+Variables
+metaDescription: Learn the difference between let, const and var in JavaScript,
+  including scope, hoisting, reassignment and which keyword to use in modern
+  code.
+image: bishal-biswas-javascript-variables-let-const-var.webp
 author: Bishal Biswas
 publishDate: 2026-12-19
 isDraft: false
