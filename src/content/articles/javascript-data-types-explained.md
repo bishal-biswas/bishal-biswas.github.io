@@ -1,8 +1,10 @@
 ---
-title: "JavaScript Data Types Explained for Beginners"
+title: JavaScript Data Types Explained for Beginners
 slug: javascript-data-types-explained
-metaDescription: Learn all eight JavaScript data types, the difference between primitives and objects, how typeof works, and the type conversion traps beginners hit.
-image: https://placehold.co/1200x630/00151f/f7df1e/png?text=JS+Data+Types
+metaDescription: Learn all eight JavaScript data types, the difference between
+  primitives and objects, how typeof works, and the type conversion traps
+  beginners hit.
+image: bishal-biswas-javascript-data-types-explained.webp
 author: Bishal Biswas
 publishDate: 2026-12-21
 isDraft: false
