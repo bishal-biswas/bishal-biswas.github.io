@@ -1,8 +1,10 @@
 ---
-title: "JavaScript Functions and Arrow Functions Explained"
+title: JavaScript Functions and Arrow Functions Explained
 slug: javascript-functions-arrow-functions
-metaDescription: Learn how JavaScript functions work, from declarations and expressions to arrow functions, parameters, default values, return values and the this keyword.
-image: https://placehold.co/1200x630/00151f/f7df1e/png?text=JS+Functions
+metaDescription: Learn how JavaScript functions work, from declarations and
+  expressions to arrow functions, parameters, default values, return values and
+  the this keyword.
+image: javascript-functions-arrow-functions-bishal-biswas.webp
 author: Bishal Biswas
 publishDate: 2026-12-23
 isDraft: false
