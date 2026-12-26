@@ -1,8 +1,10 @@
 ---
-title: "JavaScript Objects Explained With Examples"
+title: JavaScript Objects Explained With Examples
 slug: javascript-objects-beginners
-metaDescription: Learn JavaScript objects from scratch, including properties, methods, dot and bracket notation, looping over keys, and common beginner mistakes.
-image: https://placehold.co/1200x630/00151f/f7df1e/png?text=JS+Objects
+metaDescription: Learn JavaScript objects from scratch, including properties,
+  methods, dot and bracket notation, looping over keys, and common beginner
+  mistakes.
+image: javascript-objects-beginners.webp
 author: Bishal Biswas
 publishDate: 2026-12-27
 isDraft: false
