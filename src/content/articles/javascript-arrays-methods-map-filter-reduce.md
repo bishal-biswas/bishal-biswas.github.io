@@ -1,8 +1,10 @@
 ---
 title: "JavaScript Array Methods: map, filter and reduce"
 slug: javascript-arrays-methods-map-filter-reduce
-metaDescription: Learn how the JavaScript array methods map, filter and reduce work, with simple examples, chaining, real use cases and the mistakes beginners often make.
-image: https://placehold.co/1200x630/00151f/f7df1e/png?text=JS+Array+Methods
+metaDescription: Learn how the JavaScript array methods map, filter and reduce
+  work, with simple examples, chaining, real use cases and the mistakes
+  beginners often make.
+image: javascript-arrays-methods-map-filter-reduce.webp
 author: Bishal Biswas
 publishDate: 2026-12-25
 isDraft: false
