@@ -1,8 +1,10 @@
 ---
-title: "JavaScript DOM Manipulation Basics"
+title: JavaScript DOM Manipulation Basics
 slug: javascript-dom-manipulation-basics
-metaDescription: Learn the basics of JavaScript DOM manipulation, including selecting elements, changing text and styles, toggling classes, and creating or removing elements.
-image: https://placehold.co/1200x630/00151f/f7df1e/png?text=DOM+Manipulation
+metaDescription: Learn the basics of JavaScript DOM manipulation, including
+  selecting elements, changing text and styles, toggling classes, and creating
+  or removing elements.
+image: javascript-dom-manipulation-basics.webp
 author: Bishal Biswas
 publishDate: 2026-12-29
 isDraft: false
