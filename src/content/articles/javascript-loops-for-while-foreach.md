@@ -1,8 +1,10 @@
 ---
 title: "JavaScript Loops: for, while, for...of and forEach"
 slug: javascript-loops-for-while-foreach
-metaDescription: Learn JavaScript loops with simple examples, including for, while, do...while, for...of, for...in and forEach, plus when to use each and common mistakes.
-image: https://placehold.co/1200x630/00151f/f7df1e/png?text=JS+Loops
+metaDescription: Learn JavaScript loops with simple examples, including for,
+  while, do...while, for...of, for...in and forEach, plus when to use each and
+  common mistakes.
+image: javascript-loops-for-while-foreach.webp
 author: Bishal Biswas
 publishDate: 2027-01-02
 isDraft: false
