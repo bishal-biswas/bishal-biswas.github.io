@@ -1,8 +1,10 @@
 ---
-title: "JavaScript Events and addEventListener Explained"
+title: JavaScript Events and addEventListener Explained
 slug: javascript-events-addeventlistener
-metaDescription: Learn how JavaScript events work, how to use addEventListener, the event object, preventDefault, bubbling, and event delegation with beginner examples.
-image: https://placehold.co/1200x630/00151f/f7df1e/png?text=JS+Events
+metaDescription: Learn how JavaScript events work, how to use addEventListener,
+  the event object, preventDefault, bubbling, and event delegation with beginner
+  examples.
+image: javascript-events-addeventlistener.webp
 author: Bishal Biswas
 publishDate: 2026-12-31
 isDraft: false
